@@ -61,7 +61,7 @@ So in this demo:
 - **Benign=0** is treated as **"Malicious (Ransomware-like)"**.
 If you have a dedicated ransomware label column in a different dataset, change `LABEL_COL` in `train.py`.
 
-## Features used (from your CSV)
+## Features used (from CSV)
 
 We drop identifiers (`FileName`, `md5Hash`) and train on numeric features:
 
